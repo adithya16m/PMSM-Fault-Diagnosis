@@ -1,0 +1,18 @@
+clc;
+clear;
+close all;
+Vdc = 48;
+speed_rpm = 3000;
+speed_rps = speed_rpm / 60;
+omega_m = 2*pi*speed_rps;
+pole_pairs = 4;
+f_e = pole_pairs * speed_rps;
+I_peak = 5;
+I_rms = I_peak / sqrt(2);
+fprintf('DC Link Voltage = %.2f V\n', Vdc);
+fprintf('Motor Speed = %.2f RPM\n', speed_rpm);
+fprintf('Mechanical Speed = %.2f rad/s\n', omega_m);
+fprintf('Pole Pairs = %d\n', pole_pairs);
+fprintf('Electrical Frequency = %.2f Hz\n', f_e);
+fprintf('Peak Current = %.2f A\n', I_peak);
+fprintf('RMS Current = %.2f A\n', I_rms);
